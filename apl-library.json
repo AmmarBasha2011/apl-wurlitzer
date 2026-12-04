@@ -1,0 +1,20 @@
+{
+  "name": "wurlitzer",
+  "package": "wurlitzer",
+  "version": "1.0.0",
+  "title": "مكتبة wurlitzer — مكتبة wurlitzer للغة APL للغة APL",
+  "description": "مكتبة wurlitzer للغة APL. كلمات عربية للغة APL تلف حزمة wurlitzer.",
+  "entry": "wurlitzer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wurlitzer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wurlitzer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wurlitzer"
+}
