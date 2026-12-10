@@ -3,7 +3,7 @@
  "package": "wurlitzer",
  "version": "1.0.0",
  "title": "مكتبة wurlitzer للغة APL",
- "description": "مكتبة wurlitzer للغة APL. كلمات عربية للغة APL تلف حزمة wurlitzer.",
+ "description": "التقاط مخرجات الشيفرة الأصلية في بايثون بأسماء عربية: الأنابيب والتحويل.",
  "entry": "wurlitzer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
